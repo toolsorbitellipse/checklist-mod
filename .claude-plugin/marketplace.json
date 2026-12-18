@@ -1,0 +1,5 @@
+{
+  "name": "checklist-mod",
+  "owner": { "name": "toolsorbitellipse" },
+  "plugins": [{ "name": "tiba-web-checklist", "source": "./" }]
+}

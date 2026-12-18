@@ -1,0 +1,8 @@
+{
+  "name": "tiba-web-checklist",
+  "version": "0.1.0",
+  "description": "Painel com a checklist lida de /root/workspaces/tiba-web/TIBA-web/docs/checklist-guia-entrada.json",
+  "types": "./types/index.d.ts",
+  "license": "UNLICENSED",
+  "author": { "name": "tiba-web" }
+}
