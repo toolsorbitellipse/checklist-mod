@@ -72,6 +72,7 @@ export const register: Register = on => {
                       <Text dimColor={item.done}>{item.done ? '  ✔ ' : '  ☐ '}{item.text}</Text>
                     )}
                     {item.exemplo && open[item.text] && <Text dimColor>      💡 {item.exemplo}</Text>}
+                    {item.nota && <Text color="yellow">      ⚠ {item.nota}</Text>}
                   </Box>
                 ))}
               </Box>
